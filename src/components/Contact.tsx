@@ -132,7 +132,7 @@ const Contact: React.FC = () => {
               <div className="space-y-4">
                 <div className="flex items-start gap-3">
                   <span className="text-primary-yellow font-bold text-lg mt-1">✓</span>
-                  <p className="text-text-white">Full-stack MERN Development</p>
+                  <p className="text-text-white">Java Development</p>
                 </div>
                 <div className="flex items-start gap-3">
                   <span className="text-primary-yellow font-bold text-lg mt-1">✓</span>

@@ -61,7 +61,7 @@ const Hero: React.FC = () => {
               className="text-xl md:text-2xl text-text-white mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed"
             >
               Full-Stack Developer crafting exceptional digital experiences with the
-              <span className="text-primary-yellow font-semibold"> MERN stack</span> and creative design
+              <span className="text-primary-yellow font-semibold"> Java Backend</span> and creative design
             </p>
 
             <div ref={buttonsRef} className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">

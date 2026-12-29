@@ -46,7 +46,7 @@ const About: React.FC = () => {
                 <h3 className="text-xl font-semibold text-text-white">Education</h3>
               </div>
               <p className="text-text-muted leading-relaxed">
-                Recent MCA graduate and MERN stack developer with a passion for technology and innovation. 
+                Recent MCA graduate and Java Backend developer with a passion for technology and innovation. 
                 Currently expanding my expertise into Java Full-Stack development and mastering advanced system 
                 design to build scalable, real-world applications.
               </p>
@@ -89,11 +89,11 @@ const About: React.FC = () => {
                   </div>
                   <div className="flex justify-between">
                     <span className="text-text-muted">Specialization</span>
-                    <span className="text-text-white font-medium">Full-Stack Development</span>
+                    <span className="text-text-white font-medium">Java Development</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-text-muted">Primary Stack</span>
-                    <span className="text-text-white font-medium">MERN</span>
+                    <span className="text-text-white font-medium">Spring Boot Java</span>
                   </div>
                   {/* <div className="flex justify-between">
                     <span className="text-text-muted">Experience Level</span>
