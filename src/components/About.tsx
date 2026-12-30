@@ -52,10 +52,10 @@ const About: React.FC = () => {
                 </h3>
               </div>
               <p className="text-text-muted leading-relaxed">
-                Recent MCA graduate and Java Backend developer with a passion
-                for technology and innovation. Currently expanding my expertise
-                into Java Full-Stack development and mastering advanced system
-                design to build scalable, real-world applications.
+                MCA in Computer Applications from SRM Institute of Science and
+                Technology, Trichy (9.51/10 CGPA), with coursework and project
+                work centered on software engineering, database systems, OOP,
+                and full-stack application development.
               </p>
             </div>
 
@@ -100,18 +100,20 @@ const About: React.FC = () => {
                 <div className="space-y-4">
                   <div className="flex justify-between">
                     <span className="text-text-muted">Degree</span>
-                    <span className="text-text-white font-medium">MCA</span>
+                    <span className="text-text-white font-medium">
+                      MCA (9.51/10 CGPA)
+                    </span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-text-muted">Specialization</span>
                     <span className="text-text-white font-medium">
-                      Java Development
+                      Java Full-Stack
                     </span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-text-muted">Primary Stack</span>
                     <span className="text-text-white font-medium">
-                      Spring Boot Java
+                      Spring Boot, React
                     </span>
                   </div>
                   {/* <div className="flex justify-between">
@@ -121,7 +123,7 @@ const About: React.FC = () => {
                   <div className="flex justify-between">
                     <span className="text-text-muted">Location</span>
                     <span className="text-text-white font-medium">
-                      Available to Relocate
+                      Chennai / Available to Relocate
                     </span>
                   </div>
                 </div>

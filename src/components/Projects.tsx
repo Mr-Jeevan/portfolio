@@ -27,7 +27,7 @@ const Projects: React.FC = () => {
         "AES-256",
         "REST APIs",
       ],
-      category: "EdTech",
+      category: "Management",
       image: maib,
       github: "https://github.com/Mr-Jeevan/MAIB-SPRING-JDBC-BSIT.git",
     },
