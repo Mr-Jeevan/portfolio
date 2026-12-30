@@ -1,7 +1,7 @@
-import React, { useEffect, useRef } from 'react';
-import { ArrowDown, Download, ExternalLink } from 'lucide-react';
-import gsap from 'gsap';
-import InteractiveNeuralSphere from './InteractiveNetwork';
+import React, { useEffect, useRef } from "react";
+import { ArrowDown, Download, ExternalLink } from "lucide-react";
+import gsap from "gsap";
+import InteractiveNeuralSphere from "./InteractiveNetwork";
 
 const Hero: React.FC = () => {
   const heroRef = useRef<HTMLDivElement>(null);
@@ -12,17 +12,22 @@ const Hero: React.FC = () => {
   useEffect(() => {
     const tl = gsap.timeline({ delay: 1 });
 
-    tl.fromTo(titleRef.current,
+    tl.fromTo(
+      titleRef.current,
       { y: 100, opacity: 0 },
-      { y: 0, opacity: 1, duration: 1, ease: 'power3.out' }
+      { y: 0, opacity: 1, duration: 1, ease: "power3.out" },
     )
-      .fromTo(subtitleRef.current,
+      .fromTo(
+        subtitleRef.current,
         { y: 50, opacity: 0 },
-        { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out' }, '-=0.3'
+        { y: 0, opacity: 1, duration: 0.8, ease: "power2.out" },
+        "-=0.3",
       )
-      .fromTo(buttonsRef.current?.children,
+      .fromTo(
+        Array.from(buttonsRef.current?.children ?? []),
         { y: 30, opacity: 0 },
-        { y: 0, opacity: 1, duration: 0.6, stagger: 0.2, ease: 'power2.out' }, '-=0.2'
+        { y: 0, opacity: 1, duration: 0.6, stagger: 0.2, ease: "power2.out" },
+        "-=0.2",
       );
 
     // Floating animation for hero section
@@ -31,13 +36,15 @@ const Hero: React.FC = () => {
       duration: 2,
       repeat: -1,
       yoyo: true,
-      ease: 'power2.inOut'
+      ease: "power2.inOut",
     });
-
   }, []);
 
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-dark-bg">
+    <section
+      id="home"
+      className="min-h-screen flex items-center justify-center relative overflow-hidden bg-dark-bg"
+    >
       {/* Background Elements */}
       <div className="absolute inset-0 z-0 bg-radial-gradient">
         <div className="absolute top-20 left-10 w-64 h-64 bg-yellow-tint rounded-full blur-3xl"></div>
@@ -60,11 +67,19 @@ const Hero: React.FC = () => {
               ref={subtitleRef}
               className="text-xl md:text-2xl text-text-white mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed"
             >
-              Full-Stack Developer crafting exceptional digital experiences with the
-              <span className="text-primary-yellow font-semibold"> Java Backend</span> and creative design
+              Full-Stack Developer crafting exceptional digital experiences with
+              the
+              <span className="text-primary-yellow font-semibold">
+                {" "}
+                Java Backend
+              </span>{" "}
+              and creative design
             </p>
 
-            <div ref={buttonsRef} className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
+            <div
+              ref={buttonsRef}
+              className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center"
+            >
               <a
                 href="#projects"
                 className="group px-8 py-3 bg-primary-yellow text-dark-bg rounded-full text-white font-medium hover:bg-hover-yellow transition-all duration-300 flex items-center gap-2 shadow-lg hover:shadow-primary-yellow/25 hover:-translate-y-0.5"
@@ -75,7 +90,7 @@ const Hero: React.FC = () => {
 
               <a
                 href="https://drive.google.com/drive/folders/1SIgAL7M0faPO62keJoo3wfjm6XlxWK47?usp=sharing"
-                target='_blank'
+                target="_blank"
                 className="group px-8 py-3 border-2 border-border-gray text-text-white rounded-full font-medium hover:bg-yellow-tint hover:border-primary-yellow transition-all duration-300 flex items-center gap-2"
               >
                 View Resume

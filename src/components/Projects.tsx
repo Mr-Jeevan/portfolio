@@ -1,85 +1,120 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { ExternalLink, Github } from 'lucide-react';
-import gsap from 'gsap';
+import React, { useEffect, useRef, useState } from "react";
+import { ExternalLink, Github } from "lucide-react";
+import gsap from "gsap";
 // import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
-import sms from '../assets/sms.png';
-import ias from '../assets/ias.jpg';
-import lfrs from '../assets/lfrs.jpg';
-import pathfinder from '../assets/pathfinder.jpg';
-import rads from '../assets/rads.png';
+import maib from "../assets/maib.png";
+import sms from "../assets/sms.png";
+import ias from "../assets/ias.jpg";
+import lfrs from "../assets/lfrs.jpg";
+import pathfinder from "../assets/pathfinder.jpg";
+import rads from "../assets/rads.png";
 const Projects: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
-  const [filter, setFilter] = useState('All');
+  const [filter, setFilter] = useState("All");
 
   const projects = [
     {
-      title: 'Intelligent Attendance System',
-      description: 'Automated face recognition attendance system with real-time detection, confidence verification, and management dashboard for academic tracking.',
-      tech: ['React', 'Node.js', 'MongoDB', 'face-api.js', 'JWT'],
-      category: 'EdTech',
+      title: "Banking Backend Service",
+      description:
+        "Secure Spring Boot & JdbcTemplate banking backend with SQL repositories, controllers, and centralized error handling. Ensures transaction control alongside JWT authentication and AES-256 encryption.",
+      tech: [
+        "Java",
+        "Spring Boot",
+        "JdbcTemplate",
+        "MySQL",
+        "JWT",
+        "AES-256",
+        "REST APIs",
+      ],
+      category: "EdTech",
+      image: maib,
+      github: "https://github.com/Mr-Jeevan/MAIB-SPRING-JDBC-BSIT.git",
+    },
+    {
+      title: "Intelligent Attendance System",
+      description:
+        "Automated face recognition attendance system with real-time detection, confidence verification, and management dashboard for academic tracking.",
+      tech: ["React", "Node.js", "MongoDB", "face-api.js", "JWT"],
+      category: "EdTech",
       image: ias,
-      github: 'https://github.com/Mr-Jeevan/inteli-attendance-sys-rjeevan',
-      demo: 'https://ias-inteliattendancesys-1.onrender.com/'
+      github: "https://github.com/Mr-Jeevan/inteli-attendance-sys-rjeevan",
+      demo: "https://ias-inteliattendancesys-1.onrender.com/",
     },
     {
-      title: 'Path-Finder',
-      description: 'AI-powered career & life mentor that generates personalized roadmaps with milestones and mentor tips based on user-defined life goals.',
-      tech: ['React 19', 'Node.js', 'MongoDB', 'Hugging Face', 'JWT'],
-      category: 'AI',
+      title: "Path-Finder",
+      description:
+        "AI-powered career & life mentor that generates personalized roadmaps with milestones and mentor tips based on user-defined life goals.",
+      tech: ["React 19", "Node.js", "MongoDB", "Hugging Face", "JWT"],
+      category: "AI",
       image: pathfinder,
-      github: 'https://github.com/Mr-Jeevan/pathfinder-public',
-      demo: 'https://pathfinder-demo.onrender.com'
+      github: "https://github.com/Mr-Jeevan/pathfinder-public",
+      demo: "https://pathfinder-demo.onrender.com",
     },
     {
-      title: 'Student Details Management System', 
-      description: 'MCA student record management platform with CRUD operations, secure authentication, and Excel export functionality.',
-      tech: ['React', 'Node.js', 'MongoDB', 'Bootstrap 5', 'JWT'],
-      category: 'Management',
+      title: "Student Details Management System",
+      description:
+        "MCA student record management platform with CRUD operations, secure authentication, and Excel export functionality.",
+      tech: ["React", "Node.js", "MongoDB", "Bootstrap 5", "JWT"],
+      category: "Management",
       image: sms,
-      github: 'https://github.com/Mr-Jeevan/McaSms.git',
-      demo: 'https://mcasms-frontend.onrender.com/'
+      github: "https://github.com/Mr-Jeevan/McaSms.git",
+      demo: "https://mcasms-frontend.onrender.com/",
     },
     {
-      title: 'Lost Item Recovery System',
-      description: 'Real-time community platform for reporting and tracking lost/found items with integrated messaging and status tracking.',
-      tech: ['React 19', 'Python FastAPI', 'MongoDB', 'Socket.io'],
-      category: 'Community',
+      title: "Lost Item Recovery System",
+      description:
+        "Real-time community platform for reporting and tracking lost/found items with integrated messaging and status tracking.",
+      tech: ["React 19", "Python FastAPI", "MongoDB", "Socket.io"],
+      category: "Community",
       image: lfrs,
-      github: 'https://github.com/Mr-Jeevan/hybrid-lfrs',
-      demo: 'https://lfrs-iaue.onrender.com'
+      github: "https://github.com/Mr-Jeevan/hybrid-lfrs",
+      demo: "https://lfrs-iaue.onrender.com",
     },
     {
-      title: 'Road Anomaly Detection System',
-      description: 'Smart road-monitoring platform detecting potholes/speed breakers via vibration analysis and GPS tracking with geospatial visualization.',
-      tech: ['React', 'Node.js', 'MongoDB', 'Leaflet', 'Turf.js'],
-      category: 'IoT',
+      title: "Road Anomaly Detection System",
+      description:
+        "Smart road-monitoring platform detecting potholes/speed breakers via vibration analysis and GPS tracking with geospatial visualization.",
+      tech: ["React", "Node.js", "MongoDB", "Leaflet", "Turf.js"],
+      category: "IoT",
       image: rads,
-      github: 'https://github.com/Mr-Jeevan/RADS.git',
-      demo: 'https://rads-jqhp.onrender.com'
+      github: "https://github.com/Mr-Jeevan/RADS.git",
+      demo: "https://rads-jqhp.onrender.com",
     },
     {
-      title: 'E-commerce Platform',
-      description: 'Responsive clothing store e-commerce platform with real-time discount calculations, size selection, and localStorage cart persistence.',
-      tech: ['HTML5', 'CSS3', 'JavaScript ES6+', 'Bootstrap 5', 'localStorage'],
-      category: 'E-commerce',
-      image: 'https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=800',
-      github: 'https://github.com/Mr-Jeevan/Thuni-kada.git',
-      demo: 'https://mr-jeevan.github.io/Thuni-kada/'
+      title: "E-commerce Platform",
+      description:
+        "Responsive clothing store e-commerce platform with real-time discount calculations, size selection, and localStorage cart persistence.",
+      tech: ["HTML5", "CSS3", "JavaScript ES6+", "Bootstrap 5", "localStorage"],
+      category: "E-commerce",
+      image:
+        "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=800",
+      github: "https://github.com/Mr-Jeevan/Thuni-kada.git",
+      demo: "https://mr-jeevan.github.io/Thuni-kada/",
     },
   ];
 
-  const categories = ['All', 'EdTech', 'AI', 'Community', 'Management', 'E-commerce', 'IoT'];
+  const categories = [
+    "All",
+    "EdTech",
+    "AI",
+    "Community",
+    "Management",
+    "E-commerce",
+    "IoT",
+  ];
 
-  const filteredProjects = filter === 'All'
-    ? projects
-    : projects.filter(project => project.category === filter);
+  const filteredProjects =
+    filter === "All"
+      ? projects
+      : projects.filter((project) => project.category === filter);
 
   useEffect(() => {
     const section = sectionRef.current;
     if (!section) return;
 
-    gsap.fromTo(section.querySelector('.section-title'),
+    gsap.fromTo(
+      section.querySelector(".section-title"),
       { y: 50, opacity: 0 },
       {
         y: 0,
@@ -87,29 +122,34 @@ const Projects: React.FC = () => {
         duration: 0.8,
         scrollTrigger: {
           trigger: section,
-          start: 'top 80%'
-        }
-      }
+          start: "top 80%",
+        },
+      },
     );
 
-    gsap.fromTo(section.querySelectorAll('.project-card'),
+    gsap.fromTo(
+      section.querySelectorAll(".project-card"),
       { y: 100, opacity: 0 },
       {
         y: 0,
         opacity: 1,
         duration: 0.8,
         stagger: 0.2,
-        ease: 'power3.out',
+        ease: "power3.out",
         scrollTrigger: {
           trigger: section,
-          start: 'top 70%'
-        }
-      }
+          start: "top 70%",
+        },
+      },
     );
   }, [filteredProjects]);
 
   return (
-    <section id="projects" ref={sectionRef} className="py-20 bg-dark-bg relative z-10">
+    <section
+      id="projects"
+      ref={sectionRef}
+      className="py-20 bg-dark-bg relative z-10"
+    >
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="section-title text-4xl md:text-5xl font-bold mb-4 text-text-white">
@@ -126,10 +166,11 @@ const Projects: React.FC = () => {
               <button
                 key={category}
                 onClick={() => setFilter(category)}
-                className={`px-6 py-2 rounded-full transition-all duration-300 ${filter === category
-                  ? 'bg-primary-yellow text-dark-bg'
-                  : 'bg-card-gray text-text-muted hover:bg-border-gray border border-border-gray'
-                  }`}
+                className={`px-6 py-2 rounded-full transition-all duration-300 ${
+                  filter === category
+                    ? "bg-primary-yellow text-dark-bg"
+                    : "bg-card-gray text-text-muted hover:bg-border-gray border border-border-gray"
+                }`}
               >
                 {category}
               </button>
@@ -152,14 +193,14 @@ const Projects: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-dark-bg/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div className="absolute top-4 right-4 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <a
-                    target='_blank'
+                    target="_blank"
                     href={project.github}
                     className="p-2 bg-dark-bg/60 rounded-full text-primary-yellow hover:bg-dark-bg/80 transition-colors border border-border-gray"
                   >
                     <Github className="w-4 h-4" />
                   </a>
                   <a
-                    target='_blank'
+                    target="_blank"
                     href={project.demo}
                     className="p-2 bg-dark-bg/60 rounded-full text-primary-yellow hover:bg-dark-bg/80 transition-colors border border-border-gray"
                   >
